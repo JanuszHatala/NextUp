@@ -21,3 +21,16 @@ For all code modifications, enhancements, bugfixes, and CI/tooling updates:
    - Wait for CI checks or verify workflow trigger status (`gh pr checks` / `gh run list`).
    - Merge the Pull Request into `main` (using squash or merge commit as appropriate: `gh pr merge --merge` or `gh pr merge --squash`).
    - Pull the updated `main` branch locally (`git checkout main && git pull`).
+
+## Local-First & Low-CI-Burn Workflow
+To keep CI usage, runner minutes, and Actions storage minimal:
+
+1. **Verify Locally Before Pushing**:
+   - Run unit tests and debug builds locally (`./gradlew testDebugUnitTest assembleDebug`) before pushing.
+   - Push to `origin` only when a branch is ready for PR review/merge rather than after every intermediate edit.
+
+2. **Share Changes Locally Across AI Threads**:
+   - When working across multiple local AI threads on the same machine, transfer commits locally (`git rebase` or `git cherry-pick` between local feature branches) instead of pushing intermediate commits just to sync threads.
+
+3. **Keep `main` Clean**:
+   - Follow the feature-branch and PR protocol above; never push directly to `main` or leave unverified commits on remote branches.
