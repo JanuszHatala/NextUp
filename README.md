@@ -6,7 +6,7 @@
 
 A lightweight, zero-battery-drain Android application and fully responsive home screen widget that tracks and counts down to your upcoming alarms, while passively learning your full weekly alarm routine.
 
-> **Engineering Knowledge Base:** See [docs/kb/INDEX.md](docs/kb/INDEX.md) for feature specs, architectural decisions, backlog, and changelog.
+> **Documentation:** See [RELEASE_NOTES.md](RELEASE_NOTES.md) for user-facing version history and [docs/kb/INDEX.md](docs/kb/INDEX.md) for engineering specs, architectural decisions, backlog, and changelog.
 
 ---
 

@@ -7,14 +7,18 @@
   - [android-battery.md](../../.agents/rules/android-battery.md) - Strict ~0 mA passive event-driven invariants
   - [android-ui-widgets.md](../../.agents/rules/android-ui-widgets.md) - RemoteViews, Compose sizing, and AlarmManager rules
   - [git-workflow.md](../../.agents/rules/git-workflow.md) - Feature branch + PR workflow and Git identity enforcement
-  - [knowledge-base.md](../../.agents/rules/knowledge-base.md) - Mandatory `docs/kb/` sync lifecycle
+  - [knowledge-base.md](../../.agents/rules/knowledge-base.md) - Mandatory `docs/kb/` and `RELEASE_NOTES.md` sync on every change and release
 
-## Document Map
+## Document Map & Ownership
 
+- [RELEASE_NOTES.md](../../RELEASE_NOTES.md) - User-facing release notes in plain language (zero code symbols) for every published version.
 - [FEATURES.md](./FEATURES.md) - Canonical specification of implemented capabilities.
 - [BACKLOG.md](./BACKLOG.md) - Deferred features, future analytics roadmap, and Play Store backlog.
 - [DECISIONS.md](./DECISIONS.md) - Architectural Decision Records (`ADR-001` through `ADR-007`).
-- [CHANGELOG.md](./CHANGELOG.md) - Release and commit history from `v1.0.0` through `v1.5.0`.
+- [CHANGELOG.md](./CHANGELOG.md) - Technical release index (`v1.0.0` through `v1.5.0`) linking to [../../RELEASE_NOTES.md](../../RELEASE_NOTES.md).
+
+### Deep Reference Docs
+- [PLAY_STORE_ROADMAP.md](../../PLAY_STORE_ROADMAP.md) - Google Play Store release, signing, assets, and privacy checklist.
 
 ## High-Level Architecture
 

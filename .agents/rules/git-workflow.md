@@ -22,6 +22,12 @@ For all code modifications, enhancements, bugfixes, and CI/tooling updates:
    - Merge the Pull Request into `main` (using squash or merge commit as appropriate: `gh pr merge --merge` or `gh pr merge --squash`).
    - Pull the updated `main` branch locally (`git checkout main && git pull`).
 
+5. **Release & Version Bump Documentation**:
+   - Whenever a PR bumps `versionName` or `versionCode` in `app/build.gradle.kts` or prepares a released version, it must update root `RELEASE_NOTES.md`, `docs/kb/INDEX.md`, and `docs/kb/CHANGELOG.md` in the same PR per `.agents/rules/knowledge-base.md`.
+
+5. **Release & Version Bump Sync**:
+   - Any PR that bumps `versionName` or `versionCode` in `app/build.gradle.kts` or prepares a release must update `RELEASE_NOTES.md`, `docs/kb/INDEX.md`, and `docs/kb/CHANGELOG.md` in the same PR per `.agents/rules/knowledge-base.md`.
+
 ## Local-First & Low-CI-Burn Workflow
 To keep CI usage, runner minutes, and Actions storage minimal:
 
